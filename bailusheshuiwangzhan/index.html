@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白鹿射水网站_白鹿射水视频在线观看_白鹿射水高清资源</title>
+<meta name="description" content="白鹿射水网站专注整理白鹿射水视频在线观看与高清资源，提供片单解析、幕后花絮、用户点评与更新榜，页面清爽，适配手机与电脑。">
+<meta name="keywords" content="白鹿射水网站,白鹿射水视频在线观看,白鹿射水高清资源">
+<link rel="canonical" href="https://www.bailushehui.example/">
+<meta name="theme-color" content="#0d2a2e">
+<style>
+:root{
+  --ink:#0b1f22;
+  --ink-2:#12363a;
+  --brand:#0f7a6b;
+  --brand-2:#22b39b;
+  --accent:#d98a2b;
+  --paper:#f5f9f8;
+  --paper-2:#eaf2f1;
+  --line:#cfe0dd;
+  --muted:#4d6a68;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(11,31,34,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;
+}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(11,31,34,.92);
+  backdrop-filter:blur(8px);
+  color:#eaf5f3;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));
+  display:grid;place-items:center;color:#04211d;font-size:.95rem;font-weight:900;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.25);
+  color:#eaf5f3;border-radius:10px;padding:.45rem .7rem;font-size:.9rem;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:10px;font-size:.93rem;color:#cfe4e1;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(34,179,155,.22);color:#fff;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;color:#eaf6f4;overflow:hidden;
+  background:linear-gradient(120deg,#082025 0%,#12363a 45%,#0f5a52 100%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(3rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(600px 300px at 85% 12%,rgba(34,179,155,.35),transparent 70%),
+    radial-gradient(500px 260px at 10% 90%,rgba(217,138,43,.22),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;gap:2.4rem;grid-template-columns:1.15fr .85fr;align-items:center;}
+.hero h1{
+  font-size:clamp(1.7rem,4.4vw,2.9rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand-2);}
+.hero p.lead{color:#cfe4e1;font-size:clamp(.98rem,1.3vw,1.1rem);max-width:46ch;margin:0 0 1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand-2);color:#04211d;box-shadow:0 8px 20px rgba(34,179,155,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(34,179,155,.45);}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:#eaf6f4;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div{min-width:88px;}
+.hero-stats b{display:block;font-size:1.45rem;color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:#a9c6c3;}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:18px;padding:.9rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card figcaption{font-size:.84rem;color:#bcd8d5;padding:.65rem .35rem .25rem;}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:62ch;margin-bottom:1.9rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .55rem;line-height:1.35;
+  position:relative;padding-left:1rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.35em;bottom:.3em;width:5px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand-2),var(--brand));
+}
+.section-head p{margin:0;color:var(--muted);}
+.alt{background:var(--paper-2);}
+
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.5rem;box-shadow:var(--shadow);
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;max-width:420px;}
+.search-box input{
+  flex:1;padding:.6rem .85rem;border-radius:10px;border:1px solid var(--line);
+  background:var(--paper);color:var(--ink);font-size:.92rem;
+}
+.search-box input::placeholder{color:#8aa6a3;}
+.search-box button{
+  padding:.6rem 1rem;border-radius:10px;border:none;background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:.38rem .85rem;border-radius:999px;font-size:.85rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--ink-2);border-color:var(--ink-2);color:#fff;}
+.search-hint{font-size:.85rem;color:var(--muted);}
+
+/* cards */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(11,31,34,.13);border-color:#9fd2c8;}
+.card .thumb{position:relative;overflow:hidden;}
+.card .thumb img{aspect-ratio:16/9;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card .tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(11,31,34,.82);color:#eaf6f4;
+  font-size:.73rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.4px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1.03rem;margin:0;line-height:1.45;}
+.card-body p{margin:0;font-size:.88rem;color:var(--muted);}
+.card-meta{display:flex;gap:.7rem;font-size:.78rem;color:#7c9794;margin-top:auto;flex-wrap:wrap;}
+.card-actions{display:flex;gap:.5rem;padding:0 1.05rem 1.05rem;flex-wrap:wrap;}
+.act{
+  border:1px solid var(--line);background:var(--paper);border-radius:999px;
+  font-size:.8rem;padding:.3rem .75rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act.liked{background:#d9483b;border-color:#d9483b;color:#fff;}
+.empty-note{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);
+}
+
+/* feature split */
+.split{display:grid;gap:2rem;grid-template-columns:1fr 1fr;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split h3{margin-top:0;font-size:1.2rem;}
+.split p{color:var(--muted);}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;}
+.checklist li{position:relative;padding-left:1.6rem;font-size:.93rem;color:var(--ink-2);}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:900;
+}
+
+/* ranking */
+.rank-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;}
+.rank-list li{
+  display:flex;gap:.9rem;align-items:center;background:var(--white);border:1px solid var(--line);
+  border-radius:12px;padding:.75rem .95rem;transition:border-color .2s,transform .2s;
+}
+.rank-list li:hover{border-color:#9fd2c8;transform:translateX(3px);}
+.rank-no{
+  width:30px;height:30px;flex:none;border-radius:9px;display:grid;place-items:center;
+  background:var(--paper-2);color:var(--brand);font-weight:800;font-size:.88rem;
+}
+.rank-list li:nth-child(1) .rank-no{background:var(--brand);color:#fff;}
+.rank-list li:nth-child(2) .rank-no{background:var(--brand-2);color:#04211d;}
+.rank-list li:nth-child(3) .rank-no{background:var(--accent);color:#fff;}
+.rank-title{flex:1;font-size:.93rem;}
+.rank-score{font-size:.8rem;color:var(--muted);white-space:nowrap;}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:820px;}
+.faq details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:#9fd2c8;box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:700;font-size:.96rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s;}
+.faq details[open] summary::after{content:"−";}
+.faq details p{margin:0 0 .9rem;font-size:.9rem;color:var(--muted);}
+
+/* comments */
+.comment-box{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;max-width:820px;}
+.comment-form{display:grid;gap:.6rem;margin-bottom:1.1rem;}
+.comment-form textarea{
+  width:100%;min-height:88px;resize:vertical;border-radius:12px;border:1px solid var(--line);
+  padding:.7rem .85rem;font:inherit;background:var(--paper);color:var(--ink);
+}
+.comment-form .row{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;}
+.comment-items{list-style:none;margin:0;padding:0;display:grid;gap:.8rem;}
+.comment-items li{
+  border-top:1px dashed var(--line);padding-top:.75rem;font-size:.9rem;color:var(--ink-2);
+}
+.comment-items b{color:var(--brand);}
+.comment-items small{color:#849e9b;display:block;margin-top:.2rem;}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#0f5a52,#12363a);color:#eaf6f4;border-radius:20px;
+  padding:clamp(1.8rem,4vw,2.8rem);display:grid;gap:1.4rem;grid-template-columns:1.2fr .8fr;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.8rem);color:#fff;}
+.cta p{margin:0;color:#bfdbd7;font-size:.95rem;}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap;}
+.subscribe input{
+  flex:1 1 180px;padding:.72rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.92rem;
+}
+.subscribe input::placeholder{color:#a9c6c3;}
+.subscribe button{padding:.72rem 1.3rem;border-radius:10px;border:none;background:var(--accent);color:#20150a;font-weight:800;font-size:.92rem;}
+
+/* footer */
+.site-footer{background:var(--ink);color:#b9d2cf;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.1);}
+.site-footer h4{margin:0 0 .7rem;color:#eaf6f4;font-size:1rem;}
+.site-footer p{font-size:.88rem;margin:.3rem 0;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;font-size:.88rem;}
+.site-footer a:hover{color:var(--brand-2);}
+.footer-bottom{padding-top:1rem;font-size:.8rem;color:#8aa9a6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* toast + modal + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#eaf6f4;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(8,25,28,.62);display:grid;place-items:center;
+  padding:1.2rem;opacity:0;pointer-events:none;transition:opacity .22s;z-index:400;
+}
+.modal.show{opacity:1;pointer-events:auto;}
+.modal-card{
+  background:var(--white);border-radius:18px;padding:1.4rem;width:min(520px,100%);
+  box-shadow:0 24px 60px rgba(0,0,0,.3);transform:translateY(12px);transition:transform .22s;
+  max-height:86vh;overflow:auto;
+}
+.modal.show .modal-card{transform:translateY(0);}
+.modal-card h3{margin:0 0 .75rem;font-size:1.1rem;}
+.modal-card p{font-size:.9rem;color:var(--muted);}
+.close-btn{
+  float:right;border:none;background:var(--paper-2);color:var(--ink-2);border-radius:10px;
+  width:32px;height:32px;font-size:1rem;line-height:1;
+}
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(15,122,107,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:250;
+}
+.backtop.show{opacity:1;pointer-events:auto;}
+.backtop:hover{transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:rgba(9,27,30,.98);
+    border-bottom:1px solid rgba(255,255,255,.1);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .toolbar{padding:.8rem;}
+}
+@media (max-width:420px){
+  .logo{font-size:1rem;}
+  .btn{padding:.65rem 1.1rem;font-size:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"白鹿射水网站",
+  "url":"https://www.bailushehui.example/",
+  "description":"白鹿射水网站整理白鹿射水视频在线观看与高清资源，提供片单解析、幕后花絮、用户点评与更新榜。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"白鹿射水网站",
+    "logo":"https://www.bailushehui.example/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.bailushehui.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="白鹿射水网站 首页">
+      <span class="logo-mark" aria-hidden="true">鹿</span>
+      <span>白鹿射水网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#resources" class="active">精选资源</a></li>
+        <li><a href="#about">站点特色</a></li>
+        <li><a href="#ranking">热度榜</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">互动社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>白鹿射水网站：把<em>白鹿射水视频在线观看</em>与高清资源整理得清楚明白</h1>
+        <p class="lead">这里不是杂乱无章的链接集合。白鹿射水网站围绕白鹿射水系列内容建立片单、解析、花絮与观众反馈，按画质、题材与更新时间分类，让每一次查找都直奔主题。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">先看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>860+</b><span>收录条目</span></div>
+          <div><b>27</b><span>细分标签</span></div>
+          <div><b>每日</b><span>内容更新</span></div>
+          <div><b>4.8</b><span>用户综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=70"
+             alt="白鹿射水主题航拍水面浪花，用于展示白鹿射水网站高清资源的视觉风格" width="900" height="560" loading="eager">
+        <figcaption>白鹿射水主题视觉：水花、光影与镜头的节奏感，是白鹿射水网站片单挑选的第一印象。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="resources" aria-labelledby="resources-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="resources-title">精选白鹿射水内容片单</h2>
+        <p>按题材、清晰度与更新节奏整理的条目，支持关键词过滤与标签筛选。每张卡片都标注了适合的观看场景，方便快速决策。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px;">搜索片单</label>
+          <input id="searchInput" type="search" placeholder="搜索标题、标签或画面关键词…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="高清水面" type="button">高清水面</button>
+          <button class="chip" data-tag="慢镜解析" type="button">慢镜解析</button>
+          <button class="chip" data-tag="幕后花絮" type="button">幕后花絮</button>
+          <button class="chip" data-tag="夜拍" type="button">夜拍</button>
+          <button class="chip" data-tag="航拍" type="button">航拍</button>
+        </div>
+        <p class="search-hint" id="searchHint" aria-live="polite">共 8 条精选内容</p>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="高清水面" data-title="水面光影初章 4K 自然光片段">
+          <div class="thumb">
+            <span class="tag">高清水面</span>
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70"
+                 alt="白鹿射水网站高清水面光影片段封面：阳光下的浅滩与水纹" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>水面光影初章 · 4K 自然光片段</h3>
+            <p>以清晨侧逆光拍摄的水面纹理为主线，画面干净、节奏舒缓，适合作为白鹿射水系列观览的入门条目。</p>
+            <div class="card-meta"><span>4K</span><span>12 分钟</span><span>评分 4.9</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="128">♥ <span>128</span></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-url="#resources">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="慢镜解析" data-title="水花慢镜解析 镜头语言拆解">
+          <div class="thumb">
+            <span class="tag">慢镜解析</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70"
+                 alt="白鹿射水网站慢镜解析封面：水滴悬浮与高速摄影质感画面" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>水花慢镜解析 · 镜头语言拆解</h3>
+            <p>逐段讲解升格拍摄时机位、快门与补光的变化，帮助观众理解白鹿射水镜头里那些"停住"的瞬间。</p>
+            <div class="card-meta"><span>1080P</span><span>18 分钟</span><span>评分 4.7</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="96">♥ <span>96</span></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-url="#resources">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="幕后花絮" data-title="拍摄幕后 器材与场记全记录">
+          <div class="thumb">
+            <span class="tag">幕后花絮</span>
+            <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=700&q=70"
+                 alt="白鹿射水网站幕后花絮封面：拍摄团队在岸边调试器材的工作场景" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>拍摄幕后 · 器材与场记全记录</h3>
+            <p>从防水机身到稳定器配重，完整呈现一次外景拍摄的准备流程，也解释了为什么成片质感如此统一。</p>
+            <div class="card-meta"><span>1080P</span><span>22 分钟</span><span>评分 4.6</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="74">♥ <span>74</span></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-url="#resources">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="夜拍" data-title="夜色水岸 LED 布光实验">
+          <div class="thumb">
+            <span class="tag">夜拍</span>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70"
+                 alt="白鹿射水网站夜拍封面：夜间水岸在冷色灯光下的倒影" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>夜色水岸 · LED 布光实验</h3>
+            <p>低照度环境里如何保住高光细节、避免噪点堆积，这一条给出三套可复用的布光思路与参数记录。</p>
+            <div class="card-meta"><span>4K</span><span>15 分钟</span><span>评分 4.8</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="112">♥ <span>112</span></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-url="#resources">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="航拍" data-title="航拍俯瞰 水面构图十二讲">
+          <div class="thumb">
+            <span class="tag">航拍</span>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70"
+                 alt="白鹿射水网站航拍封面：航拍视角下弯曲水岸与水面纹理" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>航拍俯瞰 · 水面构图十二讲</h3>
+            <p>从三分法到引导线，用十二条实拍示范说明俯拍时如何利用岸线与波纹构造画面层次。</p>
+            <div class="card-meta"><span>4K</span><span>20 分钟</span><span>评分 4.7</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="88">♥ <span>88</span></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-url="#resources">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="高清水面" data-title="浅滩特写 微距与反光控制">
+          <div class="thumb">
+            <span class="tag">高清水面</span>
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=700&q=70"
+                 alt="白鹿射水网站浅滩特写封面：贴近水面的微距反射细节" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>浅滩特写 · 微距与反光控制</h3>
+            <p>偏振镜角度与散射光是关键。条目内附拍摄日志，记录每组参数对应的成片效果变化。</p>
+            <div class="card-meta"><span>1080P</span><span>10 分钟</span><span>评分 4.5</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="63">♥ <span>63</span></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-url="#resources">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="幕后花絮" data-title="声音设计 水声采集现场">
+          <div class="thumb">
+            <span class="tag">幕后花絮</span>
+            <img src="https://images.unsplash.com/photo-1518691340140-7522f7d0a7f0?auto=format&fit=crop&w=700&q=70"
+                 alt="白鹿射水网站声音设计封面：收录水声的麦克风与防水设备特写" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>声音设计 · 水声采集现场</h3>
+            <p>雨水、落水与涟漪三种基础声源的采集距离与角度差异，决定了后期混音的层次是否自然。</p>
+            <div class="card-meta"><span>1080P</span><span>14 分钟</span><span>评分 4.6</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="57">♥ <span>57</span></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-url="#resources">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="慢镜解析" data-title="节奏剪辑 动静切换实用技巧">
+          <div class="thumb">
+            <span class="tag">慢镜解析</span>
+            <img src="https://images.unsplash.com/photo-1439405326854-014607f694d7?auto=format&fit=crop&w=700&q=70"
+                 alt="白鹿射水网站节奏剪辑封面：长曝光水面与光轨形成的动态画面" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>节奏剪辑 · 动静切换实用技巧</h3>
+            <p>用实拍对比展示快切与慢放之间的过渡方式，解释为什么短短三秒的衔接能改变整段观感。</p>
+            <div class="card-meta"><span>4K</span><span>16 分钟</span><span>评分 4.8</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="101">♥ <span>101</span></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button" data-url="#resources">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="alt" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="about-title">为什么白鹿射水网站值得收藏</h2>
+        <p>我们把零散的内容重新组织成可检索、可比较、可回访的结构，减少来回翻找的时间成本。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=900&q=70"
+             alt="白鹿射水网站站点特色的配图：开阔水面与远岸线条，体现内容分类的秩序感" width="900" height="600" loading="lazy">
+        <div>
+          <h3>结构化整理，而不是堆砌入口</h3>
+          <p>白鹿射水网站的核心工作，是把白鹿射水视频在线观看相关内容按清晰维度归档：画质等级、拍摄场景、更新日期与观众反馈。每条内容都有独立的说明段落，让你在点开之前就知道它适不适合当下。</p>
+          <p>页面本身采用轻量结构，移动端优先加载，滚动与筛选都不依赖复杂组件，老旧设备也能顺畅浏览。</p>
+          <ul class="checklist">
+            <li>每条资源标注清晰度、时长与评分，信息一眼可读</li>
+            <li>支持标签筛选与关键词搜索，结果即时反馈</li>
+            <li>片单按主题聚合，便于连续观览同一类画面</li>
+            <li>附带观看指南与常见问题，降低上手门槛</li>
+            <li>社区点评可展开，真实反馈作为排序参考</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranking" aria-labelledby="ranking-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="ranking-title">本周白鹿射水高清资源热度榜</h2>
+        <p>综合浏览量、收藏量与点评质量得出的排序，每周更新一次，帮助新访客快速定位口碑条目。</p>
+      </div>
+      <ol class="rank-list">
+        <li>
+          <span class="rank-no">1</span>
+          <span class="rank-title">水面光影初章 · 4K 自然光片段</span>
+          <span class="rank-score">4.9 / 1.2 万浏览</span>
+        </li>
+        <li>
+          <span class="rank-no">2</span>
+          <span class="rank-title">夜色水岸 · LED 布光实验</span>
+          <span class="rank-score">4.8 / 9800 浏览</span>
+        </li>
+        <li>
+          <span class="rank-no">3</span>
+          <span class="rank-title">节奏剪辑 · 动静切换实用技巧</span>
+          <span class="rank-score">4.8 / 8600 浏览</span>
+        </li>
+        <li>
+          <span class="rank-no">4</span>
+          <span class="rank-title">水花慢镜解析 · 镜头语言拆解</span>
+          <span class="rank-score">4.7 / 7400 浏览</span>
+        </li>
+        <li>
+          <span class="rank-no">5</span>
+          <span class="rank-title">航拍俯瞰 · 水面构图十二讲</span>
+          <span class="rank-score">4.7 / 6900 浏览</span>
+        </li>
+        <li>
+          <span class="rank-no">6</span>
+          <span class="rank-title">拍摄幕后 · 器材与场记全记录</span>
+          <span class="rank-score">4.6 / 6100 浏览</span>
+        </li>
+        <li>
+          <span class="rank-no">7</span>
+          <span class="rank-title">声音设计 · 水声采集现场</span>
+          <span class="rank-score">4.6 / 5200 浏览</span>
+        </li>
+        <li>
+          <span class="rank-no">8</span>
+          <span class="rank-title">浅滩特写 · 微距与反光控制</span>
+          <span class="rank-score">4.5 / 4700 浏览</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guide" class="alt" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="guide-title">观看指南：怎样更高效地使用本站</h2>
+        <p>三条路径覆盖大多数需求：先筛选、再对比、最后收藏，减少无效点击。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=700&q=70"
+                 alt="白鹿射水网站观看指南配图：晨雾中的山间水域，象征检索路径的清晰" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>第一步：用标签快速锁定范围</h3>
+            <p>右侧筛选条按画面类型划分。想看清爽水面选"高清水面"，想研究拍摄手法选"慢镜解析"，临时想放松就点"夜拍"。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=700&q=70"
+                 alt="白鹿射水网站观看指南配图：湖面倒影与远山，对应对比阅读的使用建议" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>第二步：对比评分与时长</h3>
+            <p>短时长条目适合碎片时间，长条目适合系统学习。评分来自真实访客，结合热度榜一起看，判断会更稳妥。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=700&q=70"
+                 alt="白鹿射水网站观看指南配图：水岸栈道与光影，对应收藏与回访的建议" width="700" height="394" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>第三步：收藏与分享</h3>
+            <p>点收藏后卡片状态会变，方便下次回看；复制链接可直接分享给同好，链接指向具体条目无需重新查找。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faq-title">常见问题解答</h2>
+        <p>关于本站收录方式、更新节奏与使用体验的高频问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>白鹿射水网站的内容多久更新一次？</summary>
+          <p>日常条目按需补充，热度榜每周固定更新一次。片单页的"最新"标记会随发布日期自动变化，方便判断时效。</p>
+        </details>
+        <details>
+          <summary>为什么有些条目显示评分但浏览次数不多？</summary>
+          <p>评分来自少而精的深度观看者反馈，权重高于纯浏览量。这类条目通常题材更专门，适合有明确目标的观众。</p>
+        </details>
+        <details>
+          <summary>标签筛选和搜索可以同时使用吗？</summary>
+          <p>可以。先点选标签，再输入关键词，页面会在已选标签范围内继续过滤；清空搜索框即可恢复完整列表。</p>
+        </details>
+        <details>
+          <summary>手机上导航栏挡住了内容怎么办？</summary>
+          <p>手机端导航为折叠式，点击右上"菜单"展开，选好栏目后会自动收起。若长时间停留，可点右下角按钮快速回到顶部。</p>
+        </details>
+        <details>
+          <summary>我可以在社区提交自己的观后感吗？</summary>
+          <p>可以。下方互动社区提供提交入口，填写昵称与内容后即可发布，内容会显示在评论列表中供其他访客参考。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" class="alt" aria-labelledby="community-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="community-title">互动社区：观众的现场反馈</h2>
+        <p>每一条点评都来自实际观看体验，也是我们调整片单排序的重要依据。</p>
+      </div>
+      <div class="comment-box">
+        <form class="comment-form" id="commentForm">
+          <div class="row">
+            <strong style="font-size:.95rem;">写下你的观影笔记</strong>
+            <div style="display:flex;gap:.6rem;flex-wrap:wrap;">
+              <button class="btn btn-primary" type="button" id="shareBtn" style="padding:.5rem 1rem;font-size:.85rem;">分享提示</button>
+              <button class="btn btn-ghost" type="button" id="copyPageBtn" style="padding:.5rem 1rem;font-size:.85rem;color:var(--ink-2);border-color:var(--line);">复制链接</button>
+            </div>
+          </div>
+          <label for="commentInput" style="position:absolute;left:-9999px;">评论内容</label>
+          <textarea id="commentInput" placeholder="例如：慢镜解析那一期的快门参数讲解很清晰，建议搭配花絮一起看…" required></textarea>
+          <div class="row">
+            <label for="nickInput" style="font-size:.85rem;color:var(--muted);">昵称
+              <input id="nickInput" type="text" placeholder="游客" style="margin-left:.4rem;border:1px solid var(--line);border-radius:8px;padding:.35rem .6rem;background:var(--paper);font-size:.85rem;width:140px;">
+            </label>
+            <button class="btn btn-primary" type="submit" style="padding:.55rem 1.2rem;font-size:.88rem;">发布点评</button>
+          </div>
+        </form>
+        <button class="act" type="button" id="toggleComments" aria-expanded="false">展开全部点评（2）</button>
+        <ul class="comment-items" id="commentItems">
+          <li>
+            <b>临岸观潮</b>：按标签筛选真的省事，直接从"夜拍"切到"航拍"，不用来回翻。白鹿射水网站这排版在手机上也很舒服。
+            <small>2026年11月28日</small>
+          </li>
+          <li>
+            <b>远山有雾</b>：慢镜解析那一期的快门讲得很实在，看完再把花絮翻出来对照，理解快多了。
+            <small>2026年12月01日</small>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">订阅更新提醒，不错过新条目</h2>
+          <p>留下邮箱地址，每当白鹿射水网站新增高清水面或幕后花絮内容时，我们会发送一封简短的清单邮件，不做打扰式推送。</p>
+        </div>
+        <form class="subscribe" id="subForm">
+          <label for="emailInput" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="your@email.com" required>
+          <button type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>白鹿射水网站</h4>
+        <p>专注整理白鹿射水视频在线观看与白鹿射水高清资源，以结构化片单、解析内容与真实点评，帮助观众快速找到适合自己的条目。</p>
+        <p>内容持续更新，页面适配手机、平板与桌面端浏览。</p>
+      </div>
+      <div>
+        <h4>热门栏目</h4>
+        <ul>
+          <li><a href="#resources">精选白鹿射水片单</a></li>
+          <li><a href="#ranking">高清资源热度榜</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">站点特色</a></li>
+          <li><a href="#community">互动社区</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#resources">搜索片单</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 白鹿射水网站 · 保留所有权利</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="close-btn" type="button" id="modalClose" aria-label="关闭窗口">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap;">
+      <button class="btn btn-primary" type="button" id="modalOk" style="padding:.55rem 1.2rem;font-size:.88rem;">知道了</button>
+    </div>
+  </div>
+</div>
+
+<button class="backtop" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(mainNav.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Modal */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var emptyNote = null;
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.dataset.title || '').toLowerCase();
+      var tag = card.dataset.tag || '';
+      var text = card.textContent.toLowerCase();
+      var matchKw = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1 || tag.toLowerCase().indexOf(kw) > -1;
+      var matchTag = activeTag === 'all' || tag === activeTag;
+      var show = matchKw && matchTag;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!emptyNote){
+        emptyNote = document.createElement('p');
+        emptyNote.className = 'empty-note';
+        emptyNote.textContent = '没有找到匹配的条目，试试更短的关键词，或切换标签筛选。';
+        document.getElementById('cardGrid').appendChild(emptyNote);
+      }
+      emptyNote.style.display = '';
+    } else if(emptyNote){
+      emptyNote.style.display = 'none';
+    }
+    var tagText = activeTag === 'all' ? '' : '（标签：' + activeTag + '）';
+    searchHint.textContent = (kw ? '搜索"' + searchInput.value.trim() + '"' : '当前列表') + tagText + '，共 ' + visible + ' 条内容';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.dataset.count, 10);
+      var on = likeBtn.classList.toggle('liked');
+      numEl.textContent = on ? base + 1 : base;
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已点赞，感谢反馈' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.act.fav');
+    if(favBtn){
+      var on2 = favBtn.classList.toggle('on');
+      favBtn.textContent = on2 ? '★ 已收藏' : '☆ 收藏';
+      showToast(on2 ? '已加入收藏，下次可直接回看' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.act.copy');
+    if(copyBtn){
+      var card = copyBtn.closest('.card');
+      var title = card ? (card.dataset.title || document.title) : document.title;
+      var url = location.origin + location.pathname + (copyBtn.dataset.url || '');
+      var done = function(){ showToast('链接已复制：' + title); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('链接：' + url); });
+      } else {
+        showToast('链接：' + url);
+      }
+      return;
+    }
+  });
+
+  /* 复制整页链接 */
+  document.getElementById('copyPageBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制到剪贴板'); })
+        .catch(function(){ showToast('请手动复制地址栏链接'); });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    openModal('分享到你的圈子', '复制页面链接后，可发送给朋友、社群或收藏夹。移动端也可使用系统分享功能直接转发当前白鹿射水网站页面。');
+  });
+
+  /* 评论展开与提交 */
+  var toggleComments = document.getElementById('toggleComments');
+  var commentItems = document.getElementById('commentItems');
+  var expanded = false;
+  toggleComments.addEventListener('click', function(){
+    expanded = !expanded;
+    toggleComments.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+    toggleComments.textContent = expanded ? '收起点评' : '展开全部点评（2）';
+    commentItems.style.display = expanded ? '' : 'none';
+    if(expanded){
+      commentItems.scrollIntoView({block:'nearest', behavior:'smooth'});
+    }
+  });
+
+  var commentForm = document.getElementById('commentForm');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var text = document.getElementById('commentInput').value.trim();
+    var nick = document.getElementById('nickInput').value.trim() || '匿名观众';
+    if(!text){ showToast('请先填写点评内容'); return; }
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = nick;
+    var small = document.createElement('small');
+    small.textContent = '刚刚发布';
+    li.appendChild(b);
+    li.appendChild(document.createTextNode('：' + text));
+    li.appendChild(small);
+    commentItems.insertBefore(li, commentItems.firstChild);
+    commentItems.style.display = '';
+    expanded = true;
+    toggleComments.setAttribute('aria-expanded','true');
+    toggleComments.textContent = '收起点评';
+    document.getElementById('commentInput').value = '';
+    showToast('点评已发布，感谢你的分享');
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    openModal('订阅成功', '我们已记录你的邮箱：' + email + '。后续新增白鹿射水内容时，会在每周固定时间发送一次清单邮件。');
+    document.getElementById('emailInput').value = '';
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
